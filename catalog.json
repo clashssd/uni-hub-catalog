@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "id": "windows",
+      "name": "Windows",
+      "platform": "windows",
+      "subsections": [
+        { "id": "utils", "name": "Utilities" },
+        { "id": "widgets", "name": "Widgets" },
+        { "id": "system", "name": "System" },
+        { "id": "os", "name": "OS Tools" }
+      ]
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "platform": "linux",
+      "subsections": [
+        { "id": "utils", "name": "Utilities" },
+        { "id": "widgets", "name": "Widgets" },
+        { "id": "system", "name": "System" },
+        { "id": "os", "name": "OS Tools" }
+      ]
+    },
+    {
+      "id": "macos",
+      "name": "macOS",
+      "platform": "macos",
+      "subsections": [
+        { "id": "utils", "name": "Utilities" },
+        { "id": "widgets", "name": "Widgets" },
+        { "id": "system", "name": "System" },
+        { "id": "os", "name": "OS Tools" }
+      ]
+    },
+    {
+      "id": "all",
+      "name": "All Systems",
+      "platform": "all",
+      "subsections": [
+        { "id": "utils", "name": "Utilities" },
+        { "id": "widgets", "name": "Widgets" },
+        { "id": "system", "name": "System" }
+      ]
+    }
+  ],
+  "plugins": [
+    {
+      "id": "js-weather-widget",
+      "name": "Weather Widget",
+      "description": "A lightweight weather widget with a 5-day forecast. Pure JavaScript, zero external dependencies.",
+      "github_url": "https://github.com/clashssd/plugins",
+      "repo_path": "js-weather-widget",
+      "icon_url": "",
+      "version": "1.0.0",
+      "platform": "all",
+      "category": "widgets"
+    },
+    {
+      "id": "python-system-info",
+      "name": "System Info",
+      "description": "Shows hostname, OS, CPU count and Python version via a small local HTTP server.",
+      "github_url": "https://github.com/clashssd/plugins",
+      "repo_path": "python-system-info",
+      "icon_url": "",
+      "version": "1.0.0",
+      "platform": "all",
+      "category": "system"
+    }
+  ]
+}

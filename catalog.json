@@ -90,5 +90,19 @@
       ]
     }
   ],
-  "plugins": []
+  "plugins": [
+    {
+      "id": "search-work",
+      "name": "Search Work",
+      "description": "AI-powered job search, resume management, site vault (cookies/credentials) and career automation. Ships as a signed, hash-pinned binary — the Python source is not distributed.",
+      "github_url": "https://github.com/clashssd/search-work-plugin",
+      "repo_path": "",
+      "icon_url": "https://raw.githubusercontent.com/clashssd/uni-hub-catalog/main/icons/search-work.png",
+      "version": "0.1.0",
+      "category": "utils",
+      "platform": "windows",
+      "download_url": "https://github.com/clashssd/search-work-plugin/releases/download/v0.1.0/search-work-0.1.0-win-x64.zip",
+      "sha256": "1ff19c0a78661d2ec0372d82a7aaaa85c180777c7dbb415aa72c7766b1810d43"
+    }
+  ]
 }

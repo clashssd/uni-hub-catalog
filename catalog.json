@@ -6,10 +6,22 @@
       "name": "Windows",
       "platform": "windows",
       "subsections": [
-        { "id": "utils", "name": "Utilities" },
-        { "id": "widgets", "name": "Widgets" },
-        { "id": "system", "name": "System" },
-        { "id": "os", "name": "OS Tools" }
+        {
+          "id": "utils",
+          "name": "Utilities"
+        },
+        {
+          "id": "widgets",
+          "name": "Widgets"
+        },
+        {
+          "id": "system",
+          "name": "System"
+        },
+        {
+          "id": "os",
+          "name": "OS Tools"
+        }
       ]
     },
     {
@@ -17,10 +29,22 @@
       "name": "Linux",
       "platform": "linux",
       "subsections": [
-        { "id": "utils", "name": "Utilities" },
-        { "id": "widgets", "name": "Widgets" },
-        { "id": "system", "name": "System" },
-        { "id": "os", "name": "OS Tools" }
+        {
+          "id": "utils",
+          "name": "Utilities"
+        },
+        {
+          "id": "widgets",
+          "name": "Widgets"
+        },
+        {
+          "id": "system",
+          "name": "System"
+        },
+        {
+          "id": "os",
+          "name": "OS Tools"
+        }
       ]
     },
     {
@@ -28,10 +52,22 @@
       "name": "macOS",
       "platform": "macos",
       "subsections": [
-        { "id": "utils", "name": "Utilities" },
-        { "id": "widgets", "name": "Widgets" },
-        { "id": "system", "name": "System" },
-        { "id": "os", "name": "OS Tools" }
+        {
+          "id": "utils",
+          "name": "Utilities"
+        },
+        {
+          "id": "widgets",
+          "name": "Widgets"
+        },
+        {
+          "id": "system",
+          "name": "System"
+        },
+        {
+          "id": "os",
+          "name": "OS Tools"
+        }
       ]
     },
     {
@@ -39,9 +75,18 @@
       "name": "All Systems",
       "platform": "all",
       "subsections": [
-        { "id": "utils", "name": "Utilities" },
-        { "id": "widgets", "name": "Widgets" },
-        { "id": "system", "name": "System" }
+        {
+          "id": "utils",
+          "name": "Utilities"
+        },
+        {
+          "id": "widgets",
+          "name": "Widgets"
+        },
+        {
+          "id": "system",
+          "name": "System"
+        }
       ]
     }
   ],

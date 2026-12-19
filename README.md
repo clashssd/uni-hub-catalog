@@ -53,6 +53,20 @@ For a plugin entry, the app builds:
 
 downloads it, extracts it, and looks for `{repo_path}/manifest.json` inside. If `repo_path` is empty, it falls back to a bounded recursive search (depth ≤ 4) for any `manifest.json` in the unpacked tree.
 
+## Binary-only plugins (private source)
+
+An entry may point at a prebuilt ZIP instead of a source archive. When `download_url` is set,
+the app downloads that URL (for example a GitHub Release asset); when `sha256` is set, the ZIP
+is verified against that 64-char hex digest before extraction and the install is refused on a
+mismatch. Use this for closed-source plugins whose source repo is private.
+
+```json
+{
+  "download_url": "https://github.com/owner/repo/releases/download/v1.0.0/plugin-1.0.0-win-x64.zip",
+  "sha256": "<64 lowercase hex chars>"
+}
+```
+
 ## Adding a plugin (PR checklist)
 
 1. Create the plugin dir in [`clashssd/plugins`](https://github.com/clashssd/plugins) with a valid `manifest.json`.

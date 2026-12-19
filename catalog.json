@@ -101,6 +101,19 @@
       "version": "0.1.0",
       "category": "utils",
       "platform": "windows"
+    },
+    {
+      "id": "win-customizer",
+      "name": "WinCustomizer",
+      "description": "Native Windows customization manager: background service, a Status / Marketplace / Settings panel synced with your Uni-Hub theme, and its own marketplace for widgets, themes and features. Installed from a hash-pinned binary release (source code is private).",
+      "github_url": "https://github.com/clashssd/win-customizer-plugin",
+      "repo_path": "",
+      "icon_url": "https://raw.githubusercontent.com/clashssd/uni-hub-catalog/main/icons/win-customizer.png",
+      "version": "0.1.0",
+      "category": "utils",
+      "platform": "windows",
+      "download_url": "https://github.com/clashssd/win-customizer-plugin/releases/download/v0.1.0/win-customizer-0.1.0-win-x64.zip",
+      "sha256": "6beffb9608423de2330475273331106514d7fef787f057f2fca5ad749e4a6efd"
     }
   ]
 }

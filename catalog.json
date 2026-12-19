@@ -101,8 +101,8 @@
                         "version":  "0.1.0",
                         "category":  "utils",
                         "platform":  "windows",
-                        "download_url":  "https://github.com/clashssd/search-work-plugin/releases/download/v0.1.0/search-work-0.1.0-win-x64.zip",
-                        "sha256":  "9258577c5d3fe7c868a86ef48462181da0c3072d173c4bc974dd1364bc847bd1"
+                        "sha256":  "3bab0bc91795af54b7bbbcd48c1cfe46fa297e7f098d1debe521b929149bf02d",
+                        "download_url":  "https://github.com/clashssd/search-work-plugin/releases/download/v0.1.0/search-work-0.1.0-win-x64.zip"
                     },
                     {
                         "id":  "win-customizer",

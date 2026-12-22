@@ -124,11 +124,11 @@
                         "github_url":  "https://github.com/clashssd/limit-reset-plugin",
                         "repo_path":  "",
                         "icon_url":  "https://raw.githubusercontent.com/clashssd/uni-hub-catalog/main/icons/limit-reset.png",
-                        "version":  "0.1.2",
+                        "version":  "0.1.3",
                         "category":  "utils",
                         "platform":  "windows",
-                        "download_url":  "https://github.com/clashssd/limit-reset-plugin/releases/download/v0.1.2/limit-reset-0.1.2-win-x64.zip",
-                        "sha256":  "5e948aac71df89628fb865d6b712f1174b3f4825ed39be2f7e5209f34b7e637d"
+                        "download_url":  "https://github.com/clashssd/limit-reset-plugin/releases/download/v0.1.3/limit-reset-0.1.3-win-x64.zip",
+                        "sha256":  "319b79410f758b588c84086328af5f04a5e39415918879f8a50cb692b1b3ef0e"
                     }
                 ]
 }

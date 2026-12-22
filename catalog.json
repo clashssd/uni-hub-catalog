@@ -1,134 +1,134 @@
 {
-    "version":  1,
-    "sections":  [
-                     {
-                         "id":  "windows",
-                         "name":  "Windows",
-                         "platform":  "windows",
-                         "subsections":  [
-                                             {
-                                                 "id":  "utils",
-                                                 "name":  "Utilities"
-                                             },
-                                             {
-                                                 "id":  "widgets",
-                                                 "name":  "Widgets"
-                                             },
-                                             {
-                                                 "id":  "system",
-                                                 "name":  "System"
-                                             },
-                                             {
-                                                 "id":  "os",
-                                                 "name":  "OS Tools"
-                                             }
-                                         ]
-                     },
-                     {
-                         "id":  "linux",
-                         "name":  "Linux",
-                         "platform":  "linux",
-                         "subsections":  [
-                                             {
-                                                 "id":  "utils",
-                                                 "name":  "Utilities"
-                                             },
-                                             {
-                                                 "id":  "widgets",
-                                                 "name":  "Widgets"
-                                             },
-                                             {
-                                                 "id":  "system",
-                                                 "name":  "System"
-                                             },
-                                             {
-                                                 "id":  "os",
-                                                 "name":  "OS Tools"
-                                             }
-                                         ]
-                     },
-                     {
-                         "id":  "macos",
-                         "name":  "macOS",
-                         "platform":  "macos",
-                         "subsections":  [
-                                             {
-                                                 "id":  "utils",
-                                                 "name":  "Utilities"
-                                             },
-                                             {
-                                                 "id":  "widgets",
-                                                 "name":  "Widgets"
-                                             },
-                                             {
-                                                 "id":  "system",
-                                                 "name":  "System"
-                                             },
-                                             {
-                                                 "id":  "os",
-                                                 "name":  "OS Tools"
-                                             }
-                                         ]
-                     },
-                     {
-                         "id":  "all",
-                         "name":  "All Systems",
-                         "platform":  "all",
-                         "subsections":  [
-                                             {
-                                                 "id":  "utils",
-                                                 "name":  "Utilities"
-                                             },
-                                             {
-                                                 "id":  "widgets",
-                                                 "name":  "Widgets"
-                                             },
-                                             {
-                                                 "id":  "system",
-                                                 "name":  "System"
-                                             }
-                                         ]
-                     }
-                 ],
-    "plugins":  [
-                    {
-                        "id":  "search-work",
-                        "name":  "Search Work",
-                        "description":  "AI-powered job search, resume management, site vault (cookies/credentials) and career automation. Python source distribution — dependencies auto-install on first run.",
-                        "github_url":  "https://github.com/clashssd/search-work-plugin",
-                        "repo_path":  "",
-                        "icon_url":  "https://raw.githubusercontent.com/clashssd/uni-hub-catalog/main/icons/search-work.png",
-                        "version":  "0.1.0",
-                        "category":  "utils",
-                        "platform":  "windows",
-                        "sha256":  "3bab0bc91795af54b7bbbcd48c1cfe46fa297e7f098d1debe521b929149bf02d",
-                        "download_url":  "https://github.com/clashssd/search-work-plugin/releases/download/v0.1.0/search-work-0.1.0-win-x64.zip"
-                    },
-                    {
-                        "id":  "win-customizer",
-                        "name":  "WinCustomizer",
-                        "description":  "Native Windows customization manager: background service, a Status / Marketplace / Settings panel synced with your Uni-Hub theme, and its own marketplace for widgets, themes and features. Bundles the Music Widget extension (4 skins, 5 audio visualizers, transparency, free resizing). Installed from a hash-pinned binary release (source code is private).",
-                        "github_url":  "https://github.com/clashssd/win-customizer-plugin",
-                        "repo_path":  "",
-                        "icon_url":  "https://raw.githubusercontent.com/clashssd/uni-hub-catalog/main/icons/win-customizer.png",
-                        "version":  "0.1.1",
-                        "category":  "utils",
-                        "platform":  "windows",
-                        "download_url":  "https://github.com/clashssd/win-customizer-plugin/releases/download/v0.1.1/win-customizer-0.1.1-win-x64.zip",
-                        "sha256":  "4cdda270158e055d827c321218feabf2f5c53f72f9b8c55865c6361e5a0ab4bd"
-                    },
-                    {
-                        "id":  "limit-reset",
-                        "name":  "Limit Reset",
-                        "description":  "Rotates exit IPs for the OpenCode free tier: WireGuard /32 tunnel pool + Cloudflare WARP (OpenCode-only proxy, no system routes) + local TLS proxy with per-tunnel TLS/UA rotation, and automatic 429 quota reset. Windows, hash-pinned binary distribution (source code is private: clashssd/limit-reset).",
-                        "github_url":  "https://github.com/clashssd/limit-reset-plugin",
-                        "repo_path":  "",
-                        "icon_url":  "https://raw.githubusercontent.com/clashssd/uni-hub-catalog/main/icons/limit-reset.png",
-                        "version":  "0.1.3",
-                        "category":  "utils",
-                        "platform":  "windows",
-                        "download_url":  "https://github.com/clashssd/limit-reset-plugin/releases/download/v0.1.3/limit-reset-0.1.3-win-x64.zip",
-                        "sha256":  "319b79410f758b588c84086328af5f04a5e39415918879f8a50cb692b1b3ef0e"
-                    }
-                ]
+  "version": 1,
+  "sections": [
+    {
+      "id": "windows",
+      "name": "Windows",
+      "platform": "windows",
+      "subsections": [
+        {
+          "id": "utils",
+          "name": "Utilities"
+        },
+        {
+          "id": "widgets",
+          "name": "Widgets"
+        },
+        {
+          "id": "system",
+          "name": "System"
+        },
+        {
+          "id": "os",
+          "name": "OS Tools"
+        }
+      ]
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "platform": "linux",
+      "subsections": [
+        {
+          "id": "utils",
+          "name": "Utilities"
+        },
+        {
+          "id": "widgets",
+          "name": "Widgets"
+        },
+        {
+          "id": "system",
+          "name": "System"
+        },
+        {
+          "id": "os",
+          "name": "OS Tools"
+        }
+      ]
+    },
+    {
+      "id": "macos",
+      "name": "macOS",
+      "platform": "macos",
+      "subsections": [
+        {
+          "id": "utils",
+          "name": "Utilities"
+        },
+        {
+          "id": "widgets",
+          "name": "Widgets"
+        },
+        {
+          "id": "system",
+          "name": "System"
+        },
+        {
+          "id": "os",
+          "name": "OS Tools"
+        }
+      ]
+    },
+    {
+      "id": "all",
+      "name": "All Systems",
+      "platform": "all",
+      "subsections": [
+        {
+          "id": "utils",
+          "name": "Utilities"
+        },
+        {
+          "id": "widgets",
+          "name": "Widgets"
+        },
+        {
+          "id": "system",
+          "name": "System"
+        }
+      ]
+    }
+  ],
+  "plugins": [
+    {
+      "id": "search-work",
+      "name": "Search Work",
+      "description": "AI-powered job search, resume management, site vault (cookies/credentials) and career automation. Python source distribution — dependencies auto-install on first run.",
+      "github_url": "https://github.com/clashssd/search-work-plugin",
+      "repo_path": "",
+      "icon_url": "https://raw.githubusercontent.com/clashssd/uni-hub-catalog/main/icons/search-work.png",
+      "version": "0.1.0",
+      "category": "utils",
+      "platform": "windows",
+      "sha256": "3bab0bc91795af54b7bbbcd48c1cfe46fa297e7f098d1debe521b929149bf02d",
+      "download_url": "https://github.com/clashssd/search-work-plugin/releases/download/v0.1.0/search-work-0.1.0-win-x64.zip"
+    },
+    {
+      "id": "win-customizer",
+      "name": "WinCustomizer",
+      "description": "Native Windows customization manager: background service, a Status / Marketplace / Settings panel synced with your Uni-Hub theme, and its own marketplace for widgets, themes and features. Bundles the Music Widget extension (4 skins, 5 audio visualizers, transparency, free resizing). Installed from a hash-pinned binary release (source code is private).",
+      "github_url": "https://github.com/clashssd/win-customizer-plugin",
+      "repo_path": "",
+      "icon_url": "https://raw.githubusercontent.com/clashssd/uni-hub-catalog/main/icons/win-customizer.png",
+      "version": "0.1.1",
+      "category": "utils",
+      "platform": "windows",
+      "download_url": "https://github.com/clashssd/win-customizer-plugin/releases/download/v0.1.1/win-customizer-0.1.1-win-x64.zip",
+      "sha256": "4cdda270158e055d827c321218feabf2f5c53f72f9b8c55865c6361e5a0ab4bd"
+    },
+    {
+      "id": "limit-off-opencode",
+      "name": "Limit Off OpenCode",
+      "description": "Lifts OpenCode free-tier limits: Cloudflare WARP + WireGuard/OVPN pools + your own proxy. OpenCode-only egress, auto-rotates on 429. Windows, hash-pinned plugin (clashssd/limit-off-opencode).",
+      "github_url": "https://github.com/clashssd/limit-off-opencode-plugin",
+      "repo_path": "",
+      "icon_url": "https://raw.githubusercontent.com/clashssd/uni-hub-catalog/main/icons/limit-off-opencode.png",
+      "version": "1.0.0",
+      "category": "utils",
+      "platform": "windows",
+      "download_url": "https://github.com/clashssd/limit-off-opencode-plugin/releases/download/v1.0.0/limit-off-opencode.zip",
+      "sha256": "0E87F24231AECF2D86F402419B91E8A692CD546F75D3A494180DDDAFA07F0AC6"
+    }
+  ]
 }
